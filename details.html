@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body  class="bg-black text-white">
+    
+
+    <div class="container  mt-5">
+        <div class="row">
+            <div class="col-lg-3 col-sm-6 col-md-4">
+                <img src="css/img/ryppsv1511815505.jpg" class="w-100 rounded-4" alt="">
+                <h2>Fettuccine Alfredo</h2>
+
+            </div>
+            <div class="col-md-9">
+                <h3>Instructions</h3>
+                <p>Cook pasta according to package instructions in a large pot of boiling water and salt. Add heavy cream and butter to a large skillet over medium heat until the cream bubbles and the butter melts. Whisk in parmesan and add seasoning (salt and black pepper). Let the sauce thicken slightly and then add the pasta and toss until coated in sauce. Garnish with parsley, and it's ready.</p>
+
+                <p class="fw-bold fs-4">Area: Italian</p>
+                <p class="fw-bold fs-4">Category : Pasta</p>
+                <p class="fw-bold fs-4">Recipes :</p>
+
+                <div class="buttonn bg-black">
+<button class=" m-2"></button> 
+                </div>
+                   
+                <div  class="yyy">
+        <p class="text-white">Tags: ${meal.strTags || "No Tags"}</p>
+
+        <button class="btn btn-success m-1">
+            <a class="text-white text-decoration-none" href="${meal.strSource}" target="_blank">Source</a>
+        </button>
+
+        <button class="btn btn-danger m-1">
+            <a class="text-white text-decoration-none" href="${meal.strYoutube}" target="_blank">YouTube</a>
+        </button>
+                </div>
+             
+
+                
+            </div>
+        </div>
+    </div>
+
+
+    
+    <script src="js/details.js"></script>
+</body>
+</html>
